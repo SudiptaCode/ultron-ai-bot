@@ -1,6 +1,6 @@
 # Ultron AI
 
-Ultron AI is a browser-based assistant for text chat, image understanding, and AI image generation. It is built with React and Vite and uses the Prexzy AI APIs.
+Ultron AI is a browser-based assistant for text chat, image understanding, and AI image generation. It is built with React and Vite .
 
 ## Features
 
